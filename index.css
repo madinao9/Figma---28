@@ -1,0 +1,131 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 47px 135px;
+}
+nav a {
+  font-family: sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0%;
+  text-align: center;
+  text-decoration: none;
+  color: #000000;
+}
+nav .links {
+  display: flex;
+  gap: 48px;
+}
+nav input {
+  padding: 10px 20px;
+  padding-right: 58px;
+  border-radius: 4px;
+}
+nav .input {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+section {
+  display: flex;
+  padding: 185px 135px;
+  gap: 60px;
+}
+section input {
+  padding: 13px 16px;
+  padding-right: 108px;
+  border-radius: 5px;
+  background: #F5F5F5;
+  border: none;
+}
+section .input {
+  padding: 13px 16px;
+  padding-right: 688px;
+  padding-bottom: 170px;
+  background: #F5F5F5;
+}
+section button {
+  padding: 16px 48px;
+  background-color: #DB4444;
+  color: white;
+}
+section .button {
+  text-align: end;
+}
+section h3 {
+  font-family: sans-serif;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0%;
+}
+section h4 {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 21px;
+  letter-spacing: 0%;
+}
+section p {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 21px;
+  letter-spacing: 0%;
+}
+section h2 {
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0%;
+}
+
+footer {
+  display: flex;
+  padding: 80px 135px;
+  justify-content: space-between;
+  background: #000000;
+  color: white;
+}
+footer p {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0%;
+  color: #FAFAFA;
+}
+footer a {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0%;
+  color: #FAFAFA;
+  text-decoration: none;
+}
+footer h3 {
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 20px;
+  line-height: 28px;
+  letter-spacing: 0%;
+}
+footer input {
+  padding: 12px 16px;
+  padding-right: 71px;
+  background: none;
+  border-radius: 4px;
+  border: 1.5px solid #FAFAFA;
+}/*# sourceMappingURL=index.css.map */

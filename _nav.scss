@@ -1,0 +1,30 @@
+nav{
+display: flex;
+align-items: center;
+justify-content: space-between;
+padding: 47px 135px;
+a{
+    font-family: sans-serif;
+font-weight: 400;
+font-size: 16px;
+line-height: 24px;
+letter-spacing: 0%;
+text-align: center;
+text-decoration: none;
+color: #000000;
+}
+.links{
+    display: flex;
+    gap: 48px;
+}
+input{
+    padding: 10px 20px;
+    padding-right: 58px;
+    border-radius: 4px;
+}
+.input{
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+}

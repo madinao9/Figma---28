@@ -1,0 +1,60 @@
+section{
+    display: flex;
+    padding: 185px 135px;
+    gap: 60px;
+    input{
+        padding: 13px 16px;
+        padding-right: 108px;
+        border-radius: 5px;
+        background: #F5F5F5;
+        border: none;
+
+    }
+    .input{
+        padding: 13px 16px;
+        padding-right: 688px;
+        padding-bottom: 170px;
+        background: #F5F5F5;
+
+    }
+    button{
+        padding: 16px 48px;
+      background-color: #DB4444;
+      color: white;
+
+    }
+    .button{
+text-align: end;  
+  }
+  h3{
+    font-family: sans-serif;
+font-weight: 500;
+font-style: Medium;
+font-size: 16px;
+line-height: 24px;
+letter-spacing: 0%;
+
+  }
+  h4{
+font-weight: 400;
+font-size: 14px;
+line-height: 21px;
+letter-spacing: 0%;
+
+  }
+  p{
+font-weight: 400;
+font-size: 14px;
+line-height: 21px;
+letter-spacing: 0%;
+
+  }
+  h2{
+font-weight: 500;
+font-style: Medium;
+font-size: 16px;
+line-height: 24px;
+letter-spacing: 0%;
+
+  }
+}
